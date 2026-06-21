@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="习惯打卡"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- 登录页：配置为启动页 -->
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 首页 -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="false"/>
+
+        <!-- 注册页 -->
+        <activity
+            android:name=".ui.RegisterActivity"
+            android:exported="false"/>
+
+        <!-- 添加习惯页 -->
+        <activity
+            android:name=".ui.HabitEditActivity"
+            android:exported="false"/>
+
+        <!-- 习惯详情页 -->
+        <activity
+            android:name=".ui.HabitDetailActivity"
+            android:exported="false"/>
+
+        <!-- 统计页 -->
+        <activity
+            android:name=".ui.StatisticsActivity"
+            android:exported="false"/>
+
+        <!-- 成就页 -->
+        <activity
+            android:name=".ui.AchievementActivity"
+            android:exported="false"/>
+
+        <!-- 个人中心页 -->
+        <activity
+            android:name=".ui.ProfileActivity"
+            android:exported="false"/>
+
+        <!-- 好友排行页 -->
+        <activity
+            android:name=".ui.FriendActivity"
+            android:exported="false"/>
+
+    </application>
+
+</manifest>
